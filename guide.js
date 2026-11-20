@@ -211,16 +211,20 @@ document.getElementById('install-app').onclick=async function(){
 };
 document.getElementById('dismiss-install').onclick=function(){document.getElementById('install-help').hidden=true;};
 window.addEventListener('appinstalled',function(){document.getElementById('install-app').hidden=true;});
-// Move labels, never their venue coordinates, to reduce overlap on phones.
+// Move labels around the pins while keeping each venue anchored to the map.
 var baseRenderMarkers=renderMarkers;
 renderMarkers=function(){
   baseRenderMarkers();
-  var mobile=window.matchMedia('(max-width:760px)').matches, occupied=[];
+  var occupied=[];
+  markerLayer.querySelectorAll('.mpin:not(.hidden)').forEach(function(pin){
+    var x=parseFloat(pin.style.left),y=parseFloat(pin.style.top),r=pin.offsetWidth/2;
+    occupied.push({left:x-r,right:x+r,top:y-r,bottom:y+r});
+  });
   markerLayer.querySelectorAll('.mpin').forEach(function(pin){
     var label=pin.querySelector('.mpin-label');
     label.style.left='';label.style.top='';
     var leader=pin.querySelector('.label-leader');if(leader)leader.remove();
-    if(!mobile||pin.classList.contains('hidden'))return;
+    if(pin.classList.contains('hidden'))return;
     var x=parseFloat(pin.style.left), y=parseFloat(pin.style.top), w=label.offsetWidth, h=label.offsetHeight;
     if(x<0||x>wrap.clientWidth||y<0||y>wrap.clientHeight)return;
     var left=x+26+w>wrap.clientWidth?x-26-w:x+26;
@@ -237,9 +241,11 @@ renderMarkers=function(){
       if(found)break;
     }
     occupied.push({left:left,right:left+w,top:top,bottom:top+h});
-    label.style.left=(left-x+22)+'px';label.style.top=(top-y+22)+'px';
+    var radius=pin.offsetWidth/2;
+    label.style.left=(left-x+radius)+'px';label.style.top=(top-y+radius)+'px';
     var dx=(left>x?left:left+w)-x,dy=top+h/2-y;
     leader=document.createElement('span');leader.className='label-leader';
+    leader.style.left=radius+'px';leader.style.top=radius+'px';
     leader.style.width=Math.hypot(dx,dy)+'px';leader.style.transform='rotate('+Math.atan2(dy,dx)+'rad)';
     pin.insertBefore(leader,pin.firstChild);
   });

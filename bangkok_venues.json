@@ -176,5 +176,122 @@
       "https://www.timeout.com/bangkok/theater/doc-club-friends"
     ],
     "evidence_note": "Named cinema map location. Do not alias the whole Cloud 11 complex to this tenant."
+  },
+  "qsncc": {
+    "name": "Queen Sirikit National Convention Center",
+    "aliases": [
+      "QSNCC",
+      "Queen Sirikit National Convention Centre"
+    ],
+    "neighborhood": "Khlong Toei",
+    "lat": 13.7243,
+    "lng": 100.5587,
+    "verified": true,
+    "verified_at": "2026-11-20",
+    "evidence_url": "https://mapcarta.com/37367520"
+  },
+  "bitec": {
+    "name": "BITEC",
+    "aliases": [
+      "Bangkok International Trade and Exhibition Centre"
+    ],
+    "neighborhood": "Bang Na",
+    "lat": 13.66917,
+    "lng": 100.61,
+    "verified": true,
+    "verified_at": "2026-11-20",
+    "evidence_url": "https://en.wikipedia.org/wiki/Bangkok_International_Trade_and_Exhibition_Centre"
+  },
+  "lumpinee": {
+    "name": "Lumpinee Stadium",
+    "aliases": [
+      "Lumpinee Boxing Stadium"
+    ],
+    "neighborhood": "Bang Khen",
+    "lat": 13.86709,
+    "lng": 100.60878,
+    "verified": true,
+    "verified_at": "2026-11-20",
+    "evidence_url": "https://th.geoview.info/lumpinee_boxing_stadium%2C20865391068w"
+  },
+  "hua-lamphong": {
+    "name": "Hua Lamphong Railway Station",
+    "aliases": [],
+    "neighborhood": "Hua Lamphong",
+    "lat": 13.73889,
+    "lng": 100.51667,
+    "verified": true,
+    "verified_at": "2026-11-20",
+    "evidence_url": "https://en.wikipedia.org/wiki/Hua_Lamphong_railway_station"
+  },
+  "neilson-hays": {
+    "name": "Neilson Hays Library",
+    "aliases": [],
+    "neighborhood": "Bang Rak",
+    "lat": 13.72722,
+    "lng": 100.52306,
+    "verified": true,
+    "verified_at": "2026-11-20",
+    "evidence_url": "https://en.wikipedia.org/wiki/Neilson_Hays_Library"
+  },
+  "art4c": {
+    "name": "Art4C",
+    "aliases": [],
+    "neighborhood": "Sam Yan",
+    "lat": 13.73366,
+    "lng": 100.52721,
+    "verified": true,
+    "verified_at": "2026-11-20",
+    "evidence_url": "https://mapcarta.com/N10693793825"
+  },
+  "samyan-mitrtown": {
+    "name": "Samyan Mitrtown",
+    "aliases": [],
+    "neighborhood": "Sam Yan",
+    "lat": 13.73417,
+    "lng": 100.52833,
+    "verified": true,
+    "verified_at": "2026-11-20",
+    "evidence_url": "https://en.wikipedia.org/wiki/Samyan_Mitrtown"
+  },
+  "melt-cloud11": {
+    "name": "Melt Livehouse Cloud 11",
+    "aliases": [],
+    "neighborhood": "Phra Khanong",
+    "lat": 13.6845162,
+    "lng": 100.6099509,
+    "verified": true,
+    "verified_at": "2026-11-20",
+    "evidence_url": "https://www.bangkokeventcalendar.com/venues/melt-livehouse-cloud-11"
+  },
+  "mr-fox": {
+    "name": "Mr. Fox Livehouse",
+    "aliases": [],
+    "neighborhood": "Wang Thonglang",
+    "lat": 13.7737117,
+    "lng": 100.6103831,
+    "verified": true,
+    "verified_at": "2026-11-20",
+    "evidence_url": "https://www.bangkokeventcalendar.com/venues/mr-fox-livehouse"
+  },
+  "bangkok-prep": {
+    "name": "Bangkok Prep Secondary Campus",
+    "aliases": [],
+    "neighborhood": "T77",
+    "lat": 13.71466,
+    "lng": 100.6011,
+    "verified": true,
+    "verified_at": "2026-11-20",
+    "evidence_url": "https://sport.bkkprep.ac.th/Map.asp?ID=28752"
+  },
+  "wat-rakhang": {
+    "name": "Wat Rakhang",
+    "aliases": [],
+    "neighborhood": "Wang Lang",
+    "lat": 13.7527,
+    "lng": 100.4854,
+    "verified": true,
+    "verified_at": "2026-11-20",
+    "evidence_url": "https://en.wikipedia.org/wiki/Wat_Rakhangkhositaram"
   }
 }

@@ -69,7 +69,7 @@ function applyFilters() {
     var visible=pinGroups[id].filter(matches), pin=document.getElementById('pin-'+id);
     pin.classList.toggle('hidden',!visible.length);
     pin.querySelector('.mpin-dot').textContent=visible.length>1?visible.length:(visible[0]||pinGroups[id][0]).e;
-    pin.querySelector('.mpin-label').textContent=visible.map(function(a){return a.title;}).join(' · ');
+    pin.querySelector('.mpin-label').textContent=visible.length>1 ? visible[0].venue+' · '+visible.length+' picks' : (visible[0]||{}).title||'';
   });
   document.getElementById('result-count').textContent=count+' picks'+(currentCity==='bangkok'?' · '+mapped+' with verified map locations':'');
   var empty=document.getElementById('empty-state');
@@ -150,9 +150,23 @@ flyTo = function(a) {
   showPopup(a);highlightCard(a.id);
 };
 var baseSwitchCity=switchCity;
+var pendingBangkokFit=false;
+function fitBangkokPins() {
+  if(!pendingBangkokFit || !wrap.clientWidth || !wrap.clientHeight)return;
+  pendingBangkokFit=false;
+  var pins=A.filter(hasPin);
+  if(!pins.length)return;
+  var lats=pins.map(function(a){return a.lat;}), lngs=pins.map(function(a){return a.lng;});
+  var south=Math.min(...lats), north=Math.max(...lats), west=Math.min(...lngs), east=Math.max(...lngs);
+  centerLat=(south+north)/2;centerLng=(west+east)/2;
+  zoom=15;
+  while(zoom>10 && (lngToWX(east)-lngToWX(west)>wrap.clientWidth-64 ||
+        latToWY(south)-latToWY(north)>wrap.clientHeight-72))zoom--;
+}
 switchCity=function(city) {
   filterState={category:'all',day:'',budget:'',area:'',period:'',query:'',saved:false,ended:false};
   selectedEvent=null; baseSwitchCity(city);
+  pendingBangkokFit=city==='bangkok';fitBangkokPins();
   document.querySelectorAll('.ctab').forEach(function(t){t.classList.toggle('on',t.dataset.city===city);});
   document.getElementById('search-events').value='';
   ['day-filter','budget-filter','area-filter','period-filter'].forEach(function(id){document.getElementById(id).value='';});
@@ -230,7 +244,7 @@ renderMarkers=function(){
     pin.insertBefore(leader,pin.firstChild);
   });
 };
-new ResizeObserver(function(){render();}).observe(wrap);
+new ResizeObserver(function(){fitBangkokPins();render();}).observe(wrap);
 function openSharedEvent(){var parts=location.hash.slice(1).split('/');if(CITY_CONFIG[parts[0]]){switchCity(parts[0]);var a=A.find(function(e){return String(e.id)===parts[1];});if(a)flyTo(a);}}
 window.addEventListener('hashchange',openSharedEvent);
 document.querySelectorAll('.pill,.ctab,.zbtn').forEach(function(control){

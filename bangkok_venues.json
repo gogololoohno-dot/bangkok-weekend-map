@@ -293,5 +293,74 @@
     "verified": true,
     "verified_at": "2026-11-20",
     "evidence_url": "https://en.wikipedia.org/wiki/Wat_Rakhangkhositaram"
+  },
+  "memorial-bridge": {
+    "name": "Memorial Bridge",
+    "aliases": [],
+    "neighborhood": "Phra Nakhon",
+    "lat": 13.73917,
+    "lng": 100.4975,
+    "verified": true,
+    "verified_at": "2026-12-10",
+    "evidence_url": "https://en.wikipedia.org/wiki/Memorial_Bridge_(Bangkok)",
+    "evidence_note": "Published coordinates for the named venue."
+  },
+  "rama-viii-bridge": {
+    "name": "Rama VIII Bridge",
+    "aliases": [],
+    "neighborhood": "Phra Nakhon",
+    "lat": 13.76917,
+    "lng": 100.496806,
+    "verified": true,
+    "verified_at": "2026-12-10",
+    "evidence_url": "https://en.wikipedia.org/wiki/Rama_VIII_Bridge",
+    "evidence_note": "Published coordinates for the named venue."
+  },
+  "wat-arun": {
+    "name": "Wat Arun",
+    "aliases": [],
+    "neighborhood": "Bangkok Yai",
+    "lat": 13.74361,
+    "lng": 100.48889,
+    "verified": true,
+    "verified_at": "2026-12-10",
+    "evidence_url": "https://en.wikipedia.org/wiki/Wat_Arun",
+    "evidence_note": "Published coordinates for the named venue."
+  },
+  "wat-kalayanamit": {
+    "name": "Wat Kalayanamit",
+    "aliases": [],
+    "neighborhood": "Kudi Chin",
+    "lat": 13.739939,
+    "lng": 100.491226,
+    "verified": true,
+    "verified_at": "2026-12-10",
+    "evidence_url": "https://en.wikipedia.org/wiki/Wat_Kanlayanamit",
+    "evidence_note": "Published coordinates for the named venue."
+  },
+  "bacc": {
+    "name": "Bangkok Art and Culture Centre",
+    "aliases": [],
+    "neighborhood": "Pathumwan",
+    "lat": 13.74675,
+    "lng": 100.53027,
+    "verified": true,
+    "verified_at": "2026-12-10",
+    "evidence_url": "https://www.lovethailand.org/travel/en/15662-Attraction-Bangkok.html",
+    "evidence_note": "Published coordinates for the named venue."
+  },
+  "kodang-stadium": {
+    "name": "Kodang Stadium",
+    "aliases": [
+      "Kodang Stadium Futsal Field"
+    ],
+    "neighborhood": "Khlong Toei",
+    "lat": 13.7127553,
+    "lng": 100.5626768,
+    "verified": true,
+    "verified_at": "2026-12-10",
+    "evidence_url": "https://hoshilive.com/en/event/goodfood-vol-05",
+    "evidence_note": "Named-venue directions coordinates; 444 Kasem Rat Road.",
+    "maps_url": "https://google.com/maps/dir/?api=1&destination=13.7127553,100.5626768"
   }
 }

@@ -395,5 +395,128 @@
     "verified_at": "2026-12-20",
     "evidence_url": "https://mapcarta.com/W1331936537",
     "evidence_note": "Named venue coordinates; pin represents venue or venue grounds."
+  },
+  "cloud11": {
+    "name": "Cloud 11",
+    "aliases": [],
+    "neighborhood": "Phra Khanong",
+    "lat": 13.68357,
+    "lng": 100.60855,
+    "verified": true,
+    "verified_at": "2026-12-20",
+    "evidence_url": "https://mapcarta.com/W1553806240",
+    "evidence_note": "Published named-venue coordinates; pin identifies the host building or grounds."
+  },
+  "emporium": {
+    "name": "Emporium",
+    "aliases": [],
+    "neighborhood": "Phrom Phong",
+    "lat": 13.73008,
+    "lng": 100.56884,
+    "verified": true,
+    "verified_at": "2026-12-20",
+    "evidence_url": "https://mapcarta.com/27683648",
+    "evidence_note": "Published named-venue coordinates; pin identifies the host building or grounds."
+  },
+  "marriott-queens-park": {
+    "name": "Bangkok Marriott Marquis Queen's Park",
+    "aliases": [],
+    "neighborhood": "Khlong Toei",
+    "lat": 13.72722,
+    "lng": 100.565,
+    "verified": true,
+    "verified_at": "2026-12-20",
+    "evidence_url": "https://en.wikipedia.org/wiki/Bangkok_Marriott_Marquis_Queen%27s_Park",
+    "evidence_note": "Published named-venue coordinates; pin identifies the host building or grounds."
+  },
+  "centralworld": {
+    "name": "centralwOrld",
+    "aliases": [],
+    "neighborhood": "Siam",
+    "lat": 13.74694,
+    "lng": 100.53972,
+    "verified": true,
+    "verified_at": "2026-12-20",
+    "evidence_url": "https://en.wikipedia.org/wiki/CentralWorld",
+    "evidence_note": "Published named-venue coordinates; pin identifies the host building or grounds."
+  },
+  "central-chidlom": {
+    "name": "Central Chidlom",
+    "aliases": [],
+    "neighborhood": "Chit Lom",
+    "lat": 13.744139,
+    "lng": 100.5442108,
+    "verified": true,
+    "verified_at": "2026-12-20",
+    "evidence_url": "https://frederiqueconstant.com/locations/central-chidlomthailandbangkokploenchit-road-lumpini-subdistrict-pathum-wan-district-bangkok102710330th/?v=77e0cc5ce1c2",
+    "evidence_note": "Published named-venue coordinates; pin identifies the host building or grounds."
+  },
+  "seacon-srinakarin": {
+    "name": "Seacon Square Srinakarin",
+    "aliases": [],
+    "neighborhood": "Prawet",
+    "lat": 13.69417,
+    "lng": 100.64806,
+    "verified": true,
+    "verified_at": "2026-12-20",
+    "evidence_url": "https://www.lovethailand.org/travel/en/17-Bangkok/16652-Seacon-Square-Srinakarin.html",
+    "evidence_note": "Published named-venue coordinates; pin identifies the host building or grounds."
+  },
+  "siriraj-medical": {
+    "name": "Siriraj Medical Museum",
+    "aliases": [],
+    "neighborhood": "Bangkok Noi",
+    "lat": 13.75871,
+    "lng": 100.4855,
+    "verified": true,
+    "verified_at": "2026-12-20",
+    "evidence_url": "https://mapcarta.com/N2447283108",
+    "evidence_note": "Published named-venue coordinates; pin identifies the host building or grounds."
+  },
+  "somdet-chaopraya": {
+    "name": "Somdet Chaopraya Institute of Psychiatry",
+    "aliases": [],
+    "neighborhood": "Khlong San",
+    "lat": 13.730455,
+    "lng": 100.504401,
+    "verified": true,
+    "verified_at": "2026-12-20",
+    "evidence_url": "https://en.wikipedia.org/wiki/Somdet_Chaopraya_Institute_of_Psychiatry",
+    "evidence_note": "Published named-venue coordinates; pin identifies the host building or grounds."
+  },
+  "princess-mother-park": {
+    "name": "Princess Mother Memorial Park",
+    "aliases": [],
+    "neighborhood": "Khlong San",
+    "lat": 13.7366348,
+    "lng": 100.4994605,
+    "verified": true,
+    "verified_at": "2026-12-20",
+    "evidence_url": "https://th.near-place.com/princess-mother-memorial-park-3-soi-somdet-chao-phraya-17-khlong-san",
+    "evidence_note": "Published named-venue coordinates; pin identifies the host building or grounds."
+  },
+  "crowne-plaza": {
+    "name": "Crowne Plaza Bangkok Lumpini Park",
+    "aliases": [],
+    "neighborhood": "Silom",
+    "lat": 13.72966,
+    "lng": 100.53492,
+    "verified": true,
+    "verified_at": "2026-12-20",
+    "evidence_url": "https://mapcarta.com/32261054",
+    "evidence_note": "Published named-venue coordinates; pin identifies the host building or grounds."
+  },
+  "bangkok-dock": {
+    "name": "Bangkok Island (Bangkok Dock)",
+    "aliases": [
+      "Bangkok Island"
+    ],
+    "neighborhood": "Sathorn",
+    "lat": 13.71592,
+    "lng": 100.51276,
+    "verified": true,
+    "verified_at": "2026-12-20",
+    "evidence_url": "https://mapcarta.com/W385547036",
+    "evidence_note": "Published Bangkok Dock grounds coordinate; see organizer for mooring and entrance."
   }
 }

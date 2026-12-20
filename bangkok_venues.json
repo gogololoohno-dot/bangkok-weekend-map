@@ -362,5 +362,38 @@
     "evidence_url": "https://hoshilive.com/en/event/goodfood-vol-05",
     "evidence_note": "Named-venue directions coordinates; 444 Kasem Rat Road.",
     "maps_url": "https://google.com/maps/dir/?api=1&destination=13.7127553,100.5626768"
+  },
+  "cloud11-park": {
+    "name": "Cloud 11 Park",
+    "aliases": [],
+    "neighborhood": "Phra Khanong",
+    "lat": 13.68361,
+    "lng": 100.60886,
+    "verified": true,
+    "verified_at": "2026-12-20",
+    "evidence_url": "https://mapcarta.com/W1553932651",
+    "evidence_note": "Named venue coordinates; pin represents venue or venue grounds."
+  },
+  "bangkok-kunsthalle": {
+    "name": "Bangkok Kunsthalle",
+    "aliases": [],
+    "neighborhood": "Yaowarat",
+    "lat": 13.74029,
+    "lng": 100.51489,
+    "verified": true,
+    "verified_at": "2026-12-20",
+    "evidence_url": "https://www.lovethailand.org/travel/en/17-Bangkok/16605-Bangkok-Kunsthalle.html",
+    "evidence_note": "Named venue coordinates; pin represents venue or venue grounds."
+  },
+  "thailand-cultural-centre": {
+    "name": "Thailand Cultural Centre",
+    "aliases": [],
+    "neighborhood": "Huai Khwang",
+    "lat": 13.76646,
+    "lng": 100.5741,
+    "verified": true,
+    "verified_at": "2026-12-20",
+    "evidence_url": "https://mapcarta.com/W1331936537",
+    "evidence_note": "Named venue coordinates; pin represents venue or venue grounds."
   }
 }

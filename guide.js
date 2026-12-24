@@ -174,7 +174,7 @@ switchCity=function(city) {
   var meta=typeof META_BANGKOK!=='undefined'?META_BANGKOK:{};
   var editionLabel=city==='bangkok'&&meta.weekend_start?dateLabel({start_date:meta.weekend_start,end_date:meta.weekend_end})+' '+meta.weekend_end.slice(0,4):getCityLabel(city);
   document.getElementById('city-sub').textContent=A.length+' picks · '+editionLabel;
-  document.querySelector('.badge').textContent='Weekly · Friday';
+  document.querySelector('.badge').textContent=city==='bangkok'?'Weekly · Thursday':'Weekly · Friday';
   var day=document.getElementById('day-filter');day.innerHTML='<option value="">Any day</option>';
   if(city==='bangkok'&&meta.weekend_start){['Friday','Saturday','Sunday'].forEach(function(name,i){var d=new Date(meta.weekend_start+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+i);day.add(new Option(name,d.toISOString().slice(0,10)));});}
   day.disabled=city!=='bangkok';

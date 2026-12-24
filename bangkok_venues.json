@@ -518,5 +518,235 @@
     "verified_at": "2026-12-20",
     "evidence_url": "https://mapcarta.com/W385547036",
     "evidence_note": "Published Bangkok Dock grounds coordinate; see organizer for mooring and entrance."
+  },
+  "cul": {
+    "name": "Cul de Sac",
+    "aliases": [],
+    "neighborhood": "Thonglor",
+    "lat": 13.737199,
+    "lng": 100.575803,
+    "verified": true,
+    "verified_at": "2026-12-24",
+    "evidence_url": "https://www.timeout.com/bangkok/things-to-do/spend-christmas-on-a-decked-out-thonglor-rooftop-with-an-80s-soundtrack"
+  },
+  "chare": {
+    "name": "To Chare Story",
+    "aliases": [],
+    "neighborhood": "Huai Khwang",
+    "lat": 13.788722,
+    "lng": 100.578325,
+    "verified": true,
+    "verified_at": "2026-12-24",
+    "evidence_url": "https://www.timeout.com/bangkok/things-to-do/skip-the-shop-bought-baubles-and-design-your-own-at-to-chare-story"
+  },
+  "voco": {
+    "name": "voco Bangkok Surawong",
+    "aliases": [],
+    "neighborhood": "Surawong",
+    "lat": 13.729506,
+    "lng": 100.52981,
+    "verified": true,
+    "verified_at": "2026-12-24",
+    "evidence_url": "https://www.timeout.com/bangkok/restaurants/voco-bangkok-surawong"
+  },
+  "baryard": {
+    "name": "Bar.Yard",
+    "aliases": [],
+    "neighborhood": "Lang Suan",
+    "lat": 13.738035,
+    "lng": 100.543578,
+    "verified": true,
+    "verified_at": "2026-12-24",
+    "evidence_url": "https://www.timeout.com/bangkok/things-to-do/spend-christmas-day-40-floors-up-at-bar-yard-of-the-year"
+  },
+  "misiem": {
+    "name": "Misiem’s Next Door",
+    "aliases": [],
+    "neighborhood": "Maitri Chit",
+    "lat": 13.740078,
+    "lng": 100.514553,
+    "verified": true,
+    "verified_at": "2026-12-24",
+    "evidence_url": "https://www.timeout.com/bangkok/things-to-do/hear-thai-folk-instruments-meet-electronic-mor-lam-and-drum-n-bass-at-sect"
+  },
+  "bar-temp": {
+    "name": "Bar Temp.",
+    "aliases": [],
+    "neighborhood": "Maitri Chit",
+    "lat": 13.739951,
+    "lng": 100.514685,
+    "verified": true,
+    "verified_at": "2026-12-24",
+    "evidence_url": "https://www.timeout.com/bangkok/things-to-do/catch-the-sound-of-taiwans-organik-festival-at-bat-temp"
+  },
+  "museum-siam": {
+    "name": "Museum Siam",
+    "aliases": [],
+    "neighborhood": "Phra Nakhon",
+    "lat": 13.744162,
+    "lng": 100.494134,
+    "verified": true,
+    "verified_at": "2026-12-24",
+    "evidence_url": "https://www.timeout.com/bangkok/things-to-do/pack-a-picnic-mat-and-spend-an-evening-on-museum-siams-lawn"
+  },
+  "galileo": {
+    "name": "GalileOasis",
+    "aliases": [],
+    "neighborhood": "Ratchathewi",
+    "lat": 13.751393,
+    "lng": 100.52639,
+    "verified": true,
+    "verified_at": "2026-12-24",
+    "evidence_url": "https://www.timeout.com/bangkok/things-to-do/sample-hard-to-find-thai-craft-drinks-at-galileoasis"
+  },
+  "slowcombo": {
+    "name": "Slowcombo",
+    "aliases": [],
+    "neighborhood": "Samyan",
+    "lat": 13.734574,
+    "lng": 100.527104,
+    "verified": true,
+    "verified_at": "2026-12-24",
+    "evidence_url": "https://www.timeout.com/bangkok/art/bit-studio-gallery"
+  },
+  "elsewhere": {
+    "name": "Elsewhere",
+    "aliases": [],
+    "neighborhood": "Silom",
+    "lat": 13.724783,
+    "lng": 100.53027,
+    "verified": true,
+    "verified_at": "2026-12-24",
+    "evidence_url": "https://www.timeout.com/bangkok/clubs/elsewhere"
+  },
+  "dope": {
+    "name": "Dope & Dirty",
+    "aliases": [],
+    "neighborhood": "Ekkamai",
+    "lat": 13.7323059,
+    "lng": 100.5861885,
+    "verified": true,
+    "verified_at": "2026-12-24",
+    "evidence_url": "https://dopeanddirtybkk.com/visit"
+  },
+  "scentuara": {
+    "name": "Divana Scentuara Spa",
+    "aliases": [],
+    "neighborhood": "Chit Lom",
+    "lat": 13.7466745,
+    "lng": 100.5454134,
+    "verified": true,
+    "verified_at": "2026-12-24",
+    "evidence_url": "https://www.gowabi.com/en/provider/divana-scentuara-spa-chidlom-branch"
+  },
+  "spark": {
+    "name": "MEA SPARK",
+    "aliases": [],
+    "neighborhood": "Pak Khlong Talat",
+    "lat": 13.74141,
+    "lng": 100.49961,
+    "verified": true,
+    "verified_at": "2026-12-24",
+    "evidence_url": "https://mapcarta.com/W1485366495"
+  },
+  "wat-thong-thammachat": {
+    "name": "Wat Thong Thammachat Worawihan",
+    "aliases": [],
+    "neighborhood": "Khlong San",
+    "lat": 13.73346,
+    "lng": 100.50525,
+    "verified": true,
+    "verified_at": "2026-12-24",
+    "evidence_url": "https://mapcarta.com/15556418"
+  },
+  "wat-thong-noppakhun": {
+    "name": "Wat Thong Noppakhun",
+    "aliases": [],
+    "neighborhood": "Khlong San",
+    "lat": 13.7324,
+    "lng": 100.50797,
+    "verified": true,
+    "verified_at": "2026-12-24",
+    "evidence_url": "https://mapcarta.com/15556428"
+  },
+  "anong-library": {
+    "name": "Anongkharam Learning Library",
+    "aliases": [],
+    "neighborhood": "Khlong San",
+    "lat": 13.73497,
+    "lng": 100.49797,
+    "verified": true,
+    "verified_at": "2026-12-24",
+    "evidence_url": "https://webportal.bangkok.go.th/public/user_files_editor/299/3%20Pdf%2068/a34.pdf#page=2"
+  },
+  "song-wat-lane": {
+    "name": "Song Wat Lane",
+    "aliases": [],
+    "neighborhood": "Song Wat",
+    "lat": 13.7383015,
+    "lng": 100.5069432,
+    "verified": true,
+    "verified_at": "2026-12-24",
+    "evidence_url": "https://jaruk.ai/en/heritage-in-transition/songwat-lane"
+  },
+  "bkk-island-pier": {
+    "name": "Bangkok Island Pier",
+    "aliases": [],
+    "neighborhood": "Yan Nawa",
+    "lat": 13.698177,
+    "lng": 100.548469,
+    "verified": true,
+    "verified_at": "2026-12-24",
+    "evidence_url": "https://www.eventpop.me/e/186857/naughty-xmas?aff=evp"
+  },
+  "warehouse-30": {
+    "name": "Warehouse 30",
+    "aliases": [],
+    "neighborhood": "Bang Rak",
+    "lat": 13.72837,
+    "lng": 100.51458,
+    "verified": true,
+    "verified_at": "2026-12-24",
+    "evidence_url": "https://www.lovethailand.org/travel/en/17-Bangkok/16589-Warehouse-30-Bangkok.html"
+  },
+  "postal-square": {
+    "name": "Postal Square, Grand Postal Building",
+    "aliases": [],
+    "neighborhood": "Bang Rak",
+    "lat": 13.7280719,
+    "lng": 100.5152865,
+    "verified": true,
+    "verified_at": "2026-12-24",
+    "evidence_url": "https://www.bkkpulse.com/event/bangkok-christmas-weekend-2026-72ea963d"
+  },
+  "rajadamnern": {
+    "name": "Rajadamnern Stadium",
+    "aliases": [],
+    "neighborhood": "Pom Prap Sattru Phai",
+    "lat": 13.76098,
+    "lng": 100.50876,
+    "verified": true,
+    "verified_at": "2026-12-24",
+    "evidence_url": "https://mapcarta.com/W176753957"
+  },
+  "one-bangkok-park": {
+    "name": "One Bangkok Park",
+    "aliases": [],
+    "neighborhood": "Lumphini",
+    "lat": 13.72706,
+    "lng": 100.54729,
+    "verified": true,
+    "verified_at": "2026-12-24",
+    "evidence_url": "https://mapcarta.com/W1328095238"
+  },
+  "spire-rooftop": {
+    "name": "Spire Rooftop Bar",
+    "aliases": [],
+    "neighborhood": "Silom",
+    "lat": 13.728287,
+    "lng": 100.537772,
+    "verified": true,
+    "verified_at": "2026-12-24",
+    "evidence_url": "https://www.timeout.com/bangkok/things-to-do/toast-christmas-eve-with-a-bottle-of-bubbles-at-spire-rooftop-bar"
   }
 }

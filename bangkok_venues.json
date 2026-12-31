@@ -748,5 +748,109 @@
     "verified": true,
     "verified_at": "2026-12-24",
     "evidence_url": "https://www.timeout.com/bangkok/things-to-do/toast-christmas-eve-with-a-bottle-of-bubbles-at-spire-rooftop-bar"
+  },
+  "pickle-bkk": {
+    "name": "Pickle.BKK",
+    "aliases": [
+      "Pickle.BKK"
+    ],
+    "neighborhood": "Silom",
+    "lat": 13.729294,
+    "lng": 100.541203,
+    "verified": true,
+    "verified_at": "2026-12-31",
+    "evidence_url": "https://www.timeout.com/bangkok/things-to-do/celebrate-the-launch-of-pztodays-mini-collection-with-queer-joy",
+    "evidence_note": "Published coordinates for the named venue."
+  },
+  "gumps-ari": {
+    "name": "Gump's Ari",
+    "aliases": [
+      "Gump's Ari"
+    ],
+    "neighborhood": "Ari",
+    "lat": 13.78305,
+    "lng": 100.543108,
+    "verified": true,
+    "verified_at": "2026-12-31",
+    "evidence_url": "https://www.timeout.com/bangkok/things-to-do/browse-the-pop-up-store-at-marimekko-magic-gifting-destination",
+    "evidence_note": "Published coordinates for the named venue."
+  },
+  "joyman": {
+    "name": "Joyman Gallery",
+    "aliases": [
+      "Joyman Gallery"
+    ],
+    "neighborhood": "Samran Rat",
+    "lat": 13.752099,
+    "lng": 100.504615,
+    "verified": true,
+    "verified_at": "2026-12-31",
+    "evidence_url": "https://www.timeout.com/bangkok/art/incarnation",
+    "evidence_note": "Published coordinates for the named venue."
+  },
+  "wat-pho": {
+    "name": "Wat Pho",
+    "aliases": [
+      "Wat Pho"
+    ],
+    "neighborhood": "Phra Nakhon",
+    "lat": 13.7465081,
+    "lng": 100.4930956,
+    "verified": true,
+    "verified_at": "2026-12-31",
+    "evidence_url": "https://watpho.com/en/contact/trip",
+    "evidence_note": "Published coordinates for the named venue."
+  },
+  "wat-prayoon": {
+    "name": "Wat Prayoon",
+    "aliases": [
+      "Wat Prayoon"
+    ],
+    "neighborhood": "Thon Buri",
+    "lat": 13.73671,
+    "lng": 100.49551,
+    "verified": true,
+    "verified_at": "2026-12-31",
+    "evidence_url": "https://mapcarta.com/W304092138",
+    "evidence_note": "Published coordinates for the named venue."
+  },
+  "national-museum": {
+    "name": "National Museum Bangkok",
+    "aliases": [
+      "National Museum Bangkok"
+    ],
+    "neighborhood": "Phra Nakhon",
+    "lat": 13.7575,
+    "lng": 100.49222,
+    "verified": true,
+    "verified_at": "2026-12-31",
+    "evidence_url": "https://en.wikipedia.org/wiki/Bangkok_National_Museum",
+    "evidence_note": "Published coordinates for the named venue."
+  },
+  "silpakorn-art": {
+    "name": "Art Centre, Silpakorn University",
+    "aliases": [
+      "Art Centre, Silpakorn University"
+    ],
+    "neighborhood": "Phra Nakhon",
+    "lat": 13.75292,
+    "lng": 100.48997,
+    "verified": true,
+    "verified_at": "2026-12-31",
+    "evidence_url": "https://mapcarta.com/W351091872",
+    "evidence_note": "Published coordinates for the named venue."
+  },
+  "alliance-francaise": {
+    "name": "Alliance Française Bangkok",
+    "aliases": [
+      "Alliance Française Bangkok"
+    ],
+    "neighborhood": "Lumphini",
+    "lat": 13.7294158,
+    "lng": 100.548345,
+    "verified": true,
+    "verified_at": "2026-12-31",
+    "evidence_url": "https://goo.gl/maps/6jNr9fjdWyVBAGe39",
+    "evidence_note": "Published coordinates for the named venue."
   }
 }
